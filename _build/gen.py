@@ -91,7 +91,10 @@ CONTACT = f'''		<section class="section contact" id="contact">
 def footer(contact=True):
     return (CONTACT if contact else '') + '''	</main>
 	<footer class="wrap site-footer">
-		<span>© 2026 Daru Broodryk</span>
+		<div class="footer-id">
+			<span>© 2026 Daru Broodryk</span>
+			<a class="footer-badge" href="https://creatorstoolbox.com" target="_blank" rel="noopener" title="Featured on Creators Toolbox"><img src="images/featured-on-creators-toolbox.svg" alt="Featured on Creators Toolbox" width="200" height="54" /></a>
+		</div>
 		<a href="#top">Back to top ↑</a>
 	</footer>
 	<script src="''' + asset('assets/js/site.js') + '''"></script>

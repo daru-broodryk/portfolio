@@ -312,6 +312,8 @@ a { color: inherit; }
 	font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-soft);
 }
 .site-footer a { text-decoration: none; }
+.footer-id { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.footer-badge img { display: block; max-width: 100%; height: auto; }
 @media (max-width: 760px) {
 	.contact-grid, .form { grid-template-columns: 1fr; }
 }
